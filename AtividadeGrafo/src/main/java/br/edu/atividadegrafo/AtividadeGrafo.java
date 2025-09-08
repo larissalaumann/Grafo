@@ -13,56 +13,57 @@ public class AtividadeGrafo {
     public static void main(String[] args) {
         
         System.out.println("Grafo (A) Direcionado e Ponderado");
-        Grafo gA = new Grafo(true, true);
-        gA.addVertice("A");
-        gA.addVertice("B");
-        gA.addVertice("C");
-        gA.addVertice("D");
+        Grafo grafoA = new Grafo(true, true);
+        grafoA.addVertice("A");
+        grafoA.addVertice("B");
+        grafoA.addVertice("C");
+        grafoA.addVertice("D");
 
-        gA.addAresta("A", "B", 5);
-        gA.addAresta("B", "C", 2);
-        gA.addAresta("A", "D", 7);
+        grafoA.addAresta("A", "B", 5);
+        grafoA.addAresta("B", "C", 2);
+        grafoA.addAresta("A", "D", 7);
 
-        gA.mostrarGrafo();
+        grafoA.mostrarGrafo();
 
-        gA.removerVertice("B"); 
+        grafoA.removerVertice("B"); 
 
-        gA.removerAresta("A", "B");
-        gA.removerVertice("B"); 
+        grafoA.removerAresta("A", "B");
+        grafoA.removerVertice("B"); 
 
-        gA.removerAresta("B", "C");
-        gA.removerVertice("B"); 
+        grafoA.removerAresta("B", "C");
+        grafoA.removerVertice("B"); 
 
-        gA.mostrarGrafo();System.out.println("\nGrafo (B) Não Direcionado e Não Ponderado");
-        Grafo gB = new Grafo(false, false);
-        gB.addVertice("Carlos");
-        gB.addVertice("Beto");
-        gB.addVertice("Daniel");
-        gB.addVertice("Ana");
-        gB.addVertice("Eduardo");
-        gB.addVertice("Felipe");
+        grafoA.mostrarGrafo();System.out.println("\nGrafo (B) Não Direcionado e Não Ponderado");
+        
+        Grafo grafoB = new Grafo(false, false);
+        grafoB.addVertice("Carlos");
+        grafoB.addVertice("Beto");
+        grafoB.addVertice("Daniel");
+        grafoB.addVertice("Ana");
+        grafoB.addVertice("Eduardo");
+        grafoB.addVertice("Felipe");
 
-        gB.addAresta("Carlos", "Daniel", 0);
-        gB.addAresta("Carlos", "Eduardo", 0);
-        gB.addAresta("Beto", "Ana", 0);
-        gB.addAresta("Beto", "Eduardo", 0);
-        gB.addAresta("Daniel", "Felipe", 0);
-        gB.addAresta("Ana", "Felipe", 0);
-        gB.addAresta("Eduardo", "Felipe", 0);
+        grafoB.addAresta("Carlos", "Daniel", 0);
+        grafoB.addAresta("Carlos", "Eduardo", 0);
+        grafoB.addAresta("Beto", "Ana", 0);
+        grafoB.addAresta("Beto", "Eduardo", 0);
+        grafoB.addAresta("Daniel", "Felipe", 0);
+        grafoB.addAresta("Ana", "Felipe", 0);
+        grafoB.addAresta("Eduardo", "Felipe", 0);
 
-        gB.mostrarGrafo();
+        grafoB.mostrarGrafo();
 
-        gB.removerAresta("Carlos", "Daniel");
-        gB.mostrarGrafo();
+        grafoB.removerAresta("Carlos", "Daniel");
+        grafoB.mostrarGrafo();
 
-        gB.removerVertice("Eduardo"); 
+        grafoB.removerVertice("Eduardo"); 
 
-        gB.removerAresta("Carlos", "Eduardo");
-        gB.removerAresta("Beto", "Eduardo");
-        gB.removerAresta("Eduardo", "Felipe");
-        gB.removerVertice("Eduardo");
+        grafoB.removerAresta("Carlos", "Eduardo");
+        grafoB.removerAresta("Beto", "Eduardo");
+        grafoB.removerAresta("Eduardo", "Felipe");
+        grafoB.removerVertice("Eduardo");
 
-        gB.mostrarGrafo();
+        grafoB.mostrarGrafo();
             
     }
 }
