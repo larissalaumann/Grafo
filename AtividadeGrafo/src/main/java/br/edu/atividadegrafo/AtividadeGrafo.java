@@ -65,5 +65,9 @@ public class AtividadeGrafo {
 
         grafoB.mostrarGrafo();
             
+        grafoA.mostrarMatrizAdjacente();
+        grafoA.mostrarListaAdjacente();
     }
-}
+        
+}    
+
